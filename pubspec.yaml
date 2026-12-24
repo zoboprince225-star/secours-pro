@@ -1,7 +1,7 @@
 name: annuaire_urgence
 description: Annuaire d'urgence hors ligne des Centres de Protection Civile (ONPC) - Côte d'Ivoire
 publish_to: none
-version: 1.0.0+1
+version: 2.0.0+2
 
 environment:
   sdk: ^3.3.0
@@ -12,6 +12,9 @@ dependencies:
   url_launcher: ^6.3.0
   geolocator: ^13.0.1
   shared_preferences: ^2.3.2
+  file_picker: ^8.1.2
+  flutter_tts: ^4.2.0
+  wakelock_plus: ^1.2.8
 
 flutter:
   uses-material-design: true
