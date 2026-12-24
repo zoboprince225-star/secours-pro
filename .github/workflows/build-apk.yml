@@ -40,6 +40,10 @@ jobs:
 
       - run: flutter pub get
 
+      - name: Corriger le compileSdk des plugins
+        run: |
+          find "${PUB_CACHE:-$HOME/.pub-cache}/hosted" -path "*/android/build.gradle*" -type f -exec sed -i -E 's/(compileSdk(Version)?[ =(]+)(2[0-9]|3[0-5])\b/\136/' {} +
+
       - run: flutter build apk --release
 
       - uses: actions/upload-artifact@v4
