@@ -39,6 +39,13 @@ jobs:
           python3 make_icon.py || true
 
       - run: flutter pub get
+      - run: flutter pub get
+
+      - name: Générer les icônes avec flutter_launcher_icons
+        run: dart run flutter_launcher_icons
+
+      - name: Corriger le compileSdk des plugins
+        
 
       - name: Corriger le compileSdk des plugins
         run: |
